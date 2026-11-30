@@ -1,0 +1,16 @@
+/* TEAM */
+  İşletme: Babil Bahçe — Restaurant · Nargile · Cafe
+  Konum: Pendik, İstanbul, Türkiye
+  Instagram: https://www.instagram.com/babilbahce/
+
+/* THANKS */
+  Pendik'te bahçemizi her gün dolduran misafirlerimize.
+  Babil'in Asma Bahçeleri'ne — ilhamın kaynağına.
+
+/* SITE */
+  Dil: Türkçe (tr-TR)
+  Standartlar: HTML5, CSS3, WCAG 2.2 AA hedefi, schema.org JSON-LD, llms.txt
+  Bileşenler: Next.js, React, TypeScript, Tailwind CSS, GSAP, Lenis, Three.js / React Three Fiber, Drizzle ORM, SQLite
+  Görseller: Google AI Studio (Imagen / Veo) ile üretilen sahneler ve mekândan gerçek ürün fotoğrafları
+  Yazı tipleri: Big Shoulders, Cormorant Garamond, Manrope
+  Yapay zekâ asistanları için: /llms.txt · /llms-full.txt · /api/menu.json

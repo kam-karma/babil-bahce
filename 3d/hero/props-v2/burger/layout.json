@@ -1,0 +1,36 @@
+{
+ "width": 735,
+ "height": 1100,
+ "layers": [
+  {
+   "file": "layer-1.webp",
+   "top": 0,
+   "height": 280
+  },
+  {
+   "file": "layer-2.webp",
+   "top": 280,
+   "height": 120
+  },
+  {
+   "file": "layer-3.webp",
+   "top": 400,
+   "height": 180
+  },
+  {
+   "file": "layer-4.webp",
+   "top": 580,
+   "height": 185
+  },
+  {
+   "file": "layer-5.webp",
+   "top": 765,
+   "height": 125
+  },
+  {
+   "file": "layer-6.webp",
+   "top": 890,
+   "height": 210
+  }
+ ]
+}

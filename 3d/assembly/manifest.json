@@ -1,0 +1,7 @@
+{
+  "frames": 72,
+  "start": 1,
+  "width": 1000,
+  "height": 1250,
+  "pattern": "frame_%03d.webp"
+}

@@ -1,0 +1,6 @@
+# Babil Bahçe — güvenlik açığı bildirimi / vulnerability disclosure
+# Lütfen bulduğunuz güvenlik açıklarını kamuya açıklamadan önce bize e-posta ile bildirin.
+Contact: https://www.babilbahce.com/iletisim
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: tr, en
+Canonical: https://www.babilbahce.com/.well-known/security.txt

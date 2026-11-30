@@ -1,0 +1,12 @@
+{
+  "frames": 72,
+  "start": 1,
+  "width": 800,
+  "height": 800,
+  "pattern": "frame_%03d.webp",
+  "small": {
+    "dir": "sm/",
+    "width": 360,
+    "height": 360
+  }
+}
